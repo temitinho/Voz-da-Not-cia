@@ -1,0 +1,7 @@
+{
+  "name": "Voz da Notícia",
+  "description": "An intelligent news reader that extracts text from Brazilian Portuguese news images and reads them out loud using advanced Gemini TTS.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
